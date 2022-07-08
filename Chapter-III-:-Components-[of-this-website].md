@@ -55,3 +55,48 @@ These skins are important however, to know them right now is not that important.
 
 ![image](https://user-images.githubusercontent.com/85366995/177934064-f57a0d83-93e6-4f60-98e8-1997e371a0b3.png)
 
+### 5. Hexboard
+
+**Description** : The hexboard or the graph [formally] is where all the hex's are seated. It is like the canvas which holds the hexes and essentially houses all of them.
+
+**Purpose** : The hexboard helps to connect individual components [hexes] to eachother to create meaningful patterns because, it has the capability to store connections, house bombs, assign weights and build walls.
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177955894-9e38a71a-a791-44c9-92d6-e175de3a012d.png)
+
+### 6. Hover Hex
+
+**Description** : By default, it is colored with [#1B8BCD] and signifies a hex the cursor is currently on.
+
+**Purpose** : To signify the current selected hex or node
+
+**Picture or Representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177962398-674442de-90a4-4d98-82be-62916fe42591.png)
+
+### 7.0 && 7.1 End node 
+
+**Description** : The end node or stop node is the "destination", final point till _which the path_ has to do. Generally in this project, we signify the End node as [E] standing for End.
+
+To move this from one hex to another, one can just click on it once. This sets the property of the End node to moveable. Then, clicking on any other hex will move the End node to there.
+
+**Purpose** : Representation of the destination on the Graph.
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177964011-c492d76d-f7ba-45b2-892c-3f36c0756de4.png)
+
+### 8.0 && 8.1 Bomb Node 
+
+### 9.0 && 9.1 Wall Node
+
+### 10.0 && 10.1 Weight Node 
+
+### 11.0 && 11.1 Start Node 
+
+### 12. Folder 
+
+### 13. File 
+
+### 14. Command Palette
