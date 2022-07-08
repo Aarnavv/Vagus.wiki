@@ -23,7 +23,9 @@ The below lookup table easily explains what is meant by the above few lines.
 | 9.0 , 9.1 | wall node , wall |  
 | 10.0, 10.1 | weight node, weight | 
 | 11.0, 11.1 | start node , start |
-
+| 12 | folder |
+| 13 | file  | 
+| 14 | control panel, advanced control panel, command panel, master control |
 
 The description of **all** these components are given under [Chapter III - Components [of this website]](https://github.com/Aarnavv/Vagus/wiki/Chapter-III-:-Components-%5Bof-this-website%5D). 
 
