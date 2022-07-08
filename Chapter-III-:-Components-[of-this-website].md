@@ -79,24 +79,91 @@ These skins are important however, to know them right now is not that important.
 
 **Description** : The end node or stop node is the "destination", final point till _which the path_ has to do. Generally in this project, we signify the End node as [E] standing for End.
 
-To move this from one hex to another, one can just click on it once. This sets the property of the End node to moveable. Then, clicking on any other hex will move the End node to there.
+To move this from one hex to another, one can just click on it once. This sets the property of the End node to moveable. Then, clicking on any other hex will move the End node there.
 
 **Purpose** : Representation of the destination on the Graph.
 
 **Picture or representation** : 
 
-![image](https://user-images.githubusercontent.com/85366995/177964011-c492d76d-f7ba-45b2-892c-3f36c0756de4.png)
+![image](https://user-images.githubusercontent.com/85366995/177991196-e226fbb2-93f5-42e6-ba9e-8b60a2b54386.png)
 
 ### 8.0 && 8.1 Bomb Node 
 
+**Description** : The bomb node, or bomb,is _an intermediate destination_ that a path **has** to go over before joining the start node to the end node.
+A real-life example would be an Uber pool algorithm, which stops at different places on route in between two points.
+
+To add a bomb node [only one can be added], go under "addableNodes" and then click "bombNode.io". Then clicking on any hex it will turn into a bomb. 
+To remove a bomb node one can just click on the hex hosting bomb node and then poof! it vanishes.
+
+**Purpose** : To help simulate how algorithms handle multiple stops in the same path.
+
+**Picture or Representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177990814-7e3c6876-3c88-48e6-bb55-f186034bf912.png)
+
 ### 9.0 && 9.1 Wall Node
+
+**Description** : The wall node or simply wall is a blocker. A _blocker_ is essentially a hex which does not allow a path to go through it. Quite true to its name, the wall node will act as a wall between the Start node and the End node.
+
+To add a wall node, simply go under the "addableNodes" folder and select wallNode.io. Then, any hex subsequently pressed on will turn into a wall. 
+To remove a wall node, just tap on an existing wall node hex.
+
+**Purpose** : to remove hexes from the hexboard [graph] and also create mezes and simulate unpenetrable objects in real life.
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177989060-3abe895e-1a9b-4d50-9777-af004f3c1b1f.png)
 
 ### 10.0 && 10.1 Weight Node 
 
+**Description** : The weight node or simply a weight, helps increase the _cost_ of movement over a hex. Now imagine this to be a traffic light. The weight node can in theory signify almost anything that _costs_ more than the usual. A traffic light, bad roads or even protests. This makes algorithms react differently again, because they might choose to go through or totally ignore these. In this context, a weight acts as a "deterrent", something which makes one **not** take a path.
+
+To add a weight node, simply go under the "addableNodes" folder and select weightNode.io. Then, any hex subsequently pressed on will turn into a weight. 
+To remove a weight node, just tap on an existing weight node hex.
+
+**Purpose** : To act as an influencer in terms of "exploration" of paths. It helps the algorithms take more informed decisions.
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177990642-d431e29c-06bc-47d4-8c6e-f97819b7aa33.png)
+
 ### 11.0 && 11.1 Start Node 
 
-### 12. Folder 
+**Description** : Signifies the Starting point of the path, or from where the path is support to start calculating a route to the next destination.
+
+**Purpose** : Helps signify the starting point. 
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177991388-f48a0151-e86f-405f-81a2-08ded769253d.png)
+
+### 12. Folder
+
+**Description** : This is a part of the command palette, it helps to group or "categorise" all the functionalities. They are by default expanded however, clicking on them makes them contract which makes the options under them disappear.
+
+The types of Folders in Vagus are : 
+1. algorithms : Contains a list of files having the types of algorithms possible which can be used run on the hex board.            
+2. addableNodes : Contains a list of files having the addable nodes [wall,weight,bomb] which can be added to the hexboard.
+3. mazes : Contains a list of files having the mazes that the website can draw on the hex board.
+4. speeds : Contains a list of files having which allow the user to change the speed at which an algorithm can evaluate paths.
+5. legend : Contains a list of icons and their associated meaning. 
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177995126-b80d42e0-4c89-451f-9809-be9843916010.png)
 
 ### 13. File 
 
+**Description** : Files are contained inside folders. Each file is like a "choice". Clicking on a file allows the user to leverage the possibilities which that file brings with itself.
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177994978-41c34a2e-7af0-4c31-b013-21de1051acf8.png)
+
 ### 14. Command Palette
+
+**Description** : Contains all the settings required to configure the hexboard and its actions.
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177995644-d1fa5a87-2920-458c-9cf7-61c92e6c25e5.png)
