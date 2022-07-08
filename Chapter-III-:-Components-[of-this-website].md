@@ -31,3 +31,27 @@ This chapter, contains the description, purpose and picture of all the Component
 **Picture or representation** : 
 
 ![image](https://user-images.githubusercontent.com/85366995/177931448-de1a332f-71d1-4aea-a433-f83d15c32cc7.png)
+
+### 4. Hex 
+
+**Description** : The hex also referred to as the node, is the smallest functional unit of Vagus. It is also perhaps the most important component since it controls the outcome of algorithms. 
+
+The hex thus, has a few "avatars" or "skins" : 
+- Start node
+- Bomb node 
+- Visited node 
+- Path node 
+- End node 
+- Wall node 
+- Weight node 
+- Hover node 
+- Normal node
+
+These skins are important however, to know them right now is not that important. In due course of time, while reading this page all these skins will be explained and given a meaning. 
+
+**Purpose** : The purpose of the hex, is to represent a single functional unit that can be tweaked by the user. Furthermore, in Vagus "node" and "hex" are used interchangeably because to the user this looks like a hex, to the computer it is just one of the many nodes it has to work with. 
+
+**Picture or representation** : 
+
+![image](https://user-images.githubusercontent.com/85366995/177934064-f57a0d83-93e6-4f60-98e8-1997e371a0b3.png)
+
