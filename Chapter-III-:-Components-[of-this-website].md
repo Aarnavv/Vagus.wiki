@@ -167,3 +167,7 @@ The types of Folders in Vagus are :
 **Picture or representation** : 
 
 ![image](https://user-images.githubusercontent.com/85366995/177995644-d1fa5a87-2920-458c-9cf7-61c92e6c25e5.png)
+
+With this, we come to and end of the components in the website. After this, the next chapter helps the user control the actions, folders and files using videos and pictures to make this more interactive.
+
+_Thankyou :)_
