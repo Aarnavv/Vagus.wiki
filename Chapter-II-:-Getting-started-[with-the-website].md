@@ -25,6 +25,6 @@ The below lookup table easily explains what is meant by the above few lines.
 | 11.0, 11.1 | start node , start |
 
 
-The description of **all** these components are given under [Chapter III - Components [of this website]](https://). 
+The description of **all** these components are given under [Chapter III - Components [of this website]](https://github.com/Aarnavv/Vagus/wiki/Chapter-III-:-Components-%5Bof-the-webiste%5D). 
 
 _Thankyou :)_
